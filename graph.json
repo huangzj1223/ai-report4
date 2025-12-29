@@ -1,0 +1,10 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "agent": {
+      "path": "./src/file_rag/main.py:graph"
+    }
+  },
+  "env": ".env",
+  "image_distro": "wolfi"
+}

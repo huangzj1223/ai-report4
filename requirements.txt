@@ -1,0 +1,75 @@
+# ============================================================
+# AI Report 4 - 项目依赖包
+# ============================================================
+
+# 核心框架
+langchain~=1.0.4
+langchain-core~=1.0.3
+langchain-community==0.4.1
+langgraph==1.0.2
+langgraph-checkpoint==3.0.1
+langgraph-prebuilt==1.0.2
+langgraph-sdk==0.2.9
+
+# LLM 提供商
+langchain-deepseek==1.0.0
+langchain-openai==1.0.2
+
+# MCP 适配器
+langchain-mcp-adapters==0.1.12
+mcp==1.21.0
+
+# 数据库连接
+SQLAlchemy==2.0.44
+PyMySQL==1.1.2
+
+# 环境变量管理
+python-dotenv==1.2.1
+
+# HTTP 客户端
+httpx==0.28.1
+httpx-sse==0.4.3
+requests==2.32.5
+
+# 数据验证
+pydantic==2.12.4
+pydantic-settings==2.11.0
+
+# JSON 处理
+jsonpatch==1.33
+orjson==3.11.4
+
+# 异步支持
+aiohttp==3.13.2
+anyio==4.11.0
+
+# 工具库
+tenacity==9.1.2
+tiktoken==0.12.0
+PyYAML==6.0.3
+click==8.3.0
+
+# Web 服务器（用于 LangGraph 服务）
+uvicorn==0.38.0
+starlette==0.50.0
+
+# Windows 支持
+pywin32==311
+
+# 其他依赖
+numpy==2.3.4
+tqdm==4.67.1
+colorama==0.4.6
+
+
+# Web 框架
+fastapi~=0.122.0
+python-multipart==0.0.17
+
+# 文档解析
+python-docx~=1.2.0
+PyPDF2==3.0.1
+langchain-pymupdf4llm==0.4.0
+PyMuPDF==1.24.5
+
+openpyxl~=3.1.5
